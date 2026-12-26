@@ -1,5 +1,10 @@
 # RFID Rodeo (Flipper Zero app)
 
+> **This app has moved.** It now lives in
+> [`connor-sec/RFID_Rodeo`](https://github.com/connor-sec/RFID_Rodeo/tree/main/flipper),
+> in the `flipper/` folder. New versions and fixes go there. This repository
+> stays up for its history and the v1.0 download.
+
 On-device Flipper → Proxmark3 converter. Reads a saved Flipper RFID dump
 (`.rfid`) and prints the equivalent Proxmark3 clone command.
 
